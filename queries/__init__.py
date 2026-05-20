@@ -1,0 +1,3 @@
+"""
+GitHub GraphQL Queries Package
+"""
